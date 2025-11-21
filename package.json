@@ -1,10 +1,13 @@
 {
-  "name": "@rekog/mcp-nest",
+  "name": "@iflow-mcp/nest-mcp",
   "version": "1.8.4",
   "description": "NestJS module for creating Model Context Protocol (MCP) servers",
   "main": "dist/index.js",
   "license": "MIT",
   "types": "dist/index.d.ts",
+  "bin": {
+    "nest-mcp": "./bin/nest-mcp.js"
+  },
   "files": [
     "dist",
     "src",
